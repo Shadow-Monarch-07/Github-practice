@@ -8,3 +8,10 @@ Hello! I am learning Git, GitHub and VS Code.
 - Understand commits
 - Learn branches and pull requests
 - Build real projects
+
+## What I learned today
+
+- Installed VS Code and Git
+- Created my first Git repository
+- Learned git init, git add and git commit
+- Created my first commit
