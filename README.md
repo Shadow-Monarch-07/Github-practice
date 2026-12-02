@@ -21,3 +21,8 @@ Hello! I am learning Git, GitHub and VS Code.
 - Learned git clone
 - Learned about remote repositories
 - Learning git pull and git push
+
+## Learning Git Fetch
+
+- Learned the difference between git fetch and git pull
+- Practiced synchronizing local and remote repositories
